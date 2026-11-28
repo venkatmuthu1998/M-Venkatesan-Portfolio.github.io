@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>M Venkatesan – Data Analyst</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700;800&family=Figtree:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#F6F7F2;--surface:#FFFFFF;--ink:#14231C;--muted:#52615A;--line:#D5DCD3;--green:#0F4D38;--gold:#F2B432;--on-green:#F6F7F2;
+color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0E1713;--surface:#15241D;--ink:#EAF0E8;--muted:#9DB0A5;--line:#27392F;--green:#1E7A58;--gold:#F2B432;--on-green:#F6F7F2;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#0E1713;--surface:#15241D;--ink:#EAF0E8;--muted:#9DB0A5;--line:#27392F;--green:#1E7A58;--gold:#F2B432;--on-green:#F6F7F2;color-scheme:dark}
+*,*::before,*::after{box-sizing:inherit}
+html{scroll-padding-top:env(safe-area-inset-top,0px);scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Figtree,system-ui,sans-serif}
+h1,h2,h3{font-family:'Bricolage Grotesque',Figtree,sans-serif;line-height:1.1;margin:0}
+a{color:inherit}
+a:focus-visible,button:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+.wrap{max-width:960px;margin:0 auto;padding:0 22px}
+section{padding:64px 0 0}
+h2{font-size:clamp(1.7rem,4vw,2.3rem);font-weight:800;margin-bottom:24px}
+nav{display:flex;gap:18px;flex-wrap:wrap;padding:20px 0;font-weight:500;font-size:.95rem}
+nav a{text-decoration:none;color:var(--muted)}
+nav a:hover{color:var(--ink)}
+.hero{padding-top:28px}
+.hero h1{font-size:clamp(2.8rem,10vw,5.6rem);font-weight:800;letter-spacing:-.03em}
+.role{font-size:1.25rem;color:var(--green);font-weight:600;margin:10px 0 18px}
+:root[data-theme="dark"] .role{color:var(--gold)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .role{color:var(--gold)}}
+.lead{max-width:62ch;color:var(--muted);font-size:1.1rem}
+.cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:24px}
+.btn{display:inline-block;padding:12px 20px;border-radius:8px;font-weight:600;text-decoration:none;border:2px solid var(--green);background:var(--green);color:var(--on-green)}
+.btn.alt{background:transparent;color:var(--ink);border-color:var(--line)}
+.board{margin-top:44px;background:var(--green);color:var(--on-green);border-radius:12px;padding:6px 22px;overflow-x:auto}
+.board table{width:100%;border-collapse:collapse;min-width:420px}
+.board caption{text-align:left;font-size:.85rem;padding:14px 0 6px;opacity:.8}
+.board td{padding:12px 0;border-top:1px solid rgba(246,247,242,.22)}
+.board td:last-child{text-align:right;font-family:'Bricolage Grotesque',sans-serif;font-weight:800;font-size:1.5rem;color:var(--gold)}
+.skills{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:28px 36px}
+.skills h3{font-size:1.05rem;margin-bottom:10px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:0;padding:0;list-style:none}
+.chips li{padding:4px 12px;border:1px solid var(--line);border-radius:99px;background:var(--surface);font-size:.92rem}
+.tl{border-left:3px solid var(--green);padding-left:24px;margin-left:6px}
+:root[data-theme="dark"] .tl{border-color:var(--gold)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .tl{border-color:var(--gold)}}
+.job{margin-bottom:40px}
+.job h3{font-size:1.4rem}
+.meta{color:var(--muted);margin:4px 0 12px;font-size:.95rem}
+ul.pts{margin:0;padding-left:1.1em}
+ul.pts li{margin-bottom:8px;max-width:70ch}
+.projects{display:grid;gap:22px}
+.proj{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:24px}
+.proj h3{font-size:1.35rem;margin-bottom:10px}
+.proj .chips{margin-bottom:14px}
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:28px}
+.two h3{font-size:1.05rem;margin-bottom:6px}
+.two p{margin:0 0 18px}
+.contact{padding-bottom:72px}
+.contact p{max-width:55ch;color:var(--muted)}
+footer{border-top:1px solid var(--line);padding:20px 0 28px;color:var(--muted);font-size:.9rem}
+#theme{background:none;border:1px solid var(--line);color:var(--muted);border-radius:99px;padding:4px 14px;font:inherit;font-size:.9rem;cursor:pointer;margin-left:auto}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<nav aria-label="Sections">
+<a href="#about">About</a><a href="#skills">Skills</a><a href="#experience">Experience</a><a href="#projects">Projects</a><a href="#education">Education</a><a href="#contact">Contact</a>
+<button id="theme" type="button" aria-label="Switch light or dark theme">Theme</button>
+</nav>
+
+<header class="hero">
+<h1>M Venkatesan</h1>
+<p class="role">Data Analyst</p>
+<p class="lead">I turn daily market and logistics records into reports management can act on. Six years in operational reporting and MIS, now building dashboards and models with Python, SQL and Power BI.</p>
+<div class="cta">
+<a class="btn" href="#projects">See my projects</a>
+</div>
+</header>
+
+<section id="about">
+<h2>About</h2>
+<p class="lead">I work with real transaction data: farmer, trader, sales and payment records that have to be right the first time. I validate it, reconcile it, and present it in daily, weekly and monthly reports for management and Head Office. After my Data Science training I added Python, SQL and machine learning to that foundation, and I'm looking for a data analytics team that values accurate, insight-led reporting.</p>
+</section>
+
+<section id="skills">
+<h2>Skills</h2>
+<div class="skills">
+<div><h3>Analysis and ML</h3><ul class="chips"><li>Python</li><li>Pandas</li><li>NumPy</li><li>EDA</li><li>Data cleaning</li><li>Data validation</li><li>Scikit-learn</li><li>Machine learning</li><li>Jupyter Notebook</li></ul></div>
+<div><h3>Databases</h3><ul class="chips"><li>SQL</li><li>PostgreSQL</li><li>MongoDB</li></ul></div>
+<div><h3>Dashboards and reporting</h3><ul class="chips"><li>Power BI</li><li>Plotly</li><li>Streamlit</li><li>Advanced Excel</li><li>MIS reporting</li></ul></div>
+<div><h3>Operations</h3><ul class="chips"><li>e-NAM operations</li><li>SAP SD</li><li>SAP WM</li><li>Inventory management</li></ul></div>
+<div><h3>Tools</h3><ul class="chips"><li>Git</li><li>GitHub</li><li>YouTube Data API</li></ul></div>
+</div>
+</section>
+
+<section id="experience">
+<h2>Experience</h2>
+<div class="tl">
+<article class="job">
+<h3>Mandi Analyst, Data and MIS Operations</h3>
+<p class="meta">Vettavalam Regulated Market Committee, Vettavalam · Oct 2020 – Sep 2026</p>
+<ul class="pts">
+<li>Collected, validated and analysed daily data across 10+ commodities, keeping farmer, trader, sales and transaction records accurate and consistent.</li>
+<li>Prepared daily, weekly and monthly MIS reports for management and Head Office on arrivals, sales, trading activity and performance.</li>
+<li>Built Power BI dashboards tracking commodity arrivals, sales trends and market performance.</li>
+<li>Used Excel (PivotTables, XLOOKUP) and SQL to clean and reconcile datasets, find discrepancies and speed up reporting.</li>
+<li>Ran end-to-end e-NAM operations: registration, bidding, quality assessment, auctions, weighment, billing and payments.</li>
+<li>Worked with farmers, traders, staff and banks to resolve data discrepancies and manage online payments through ICICI Bank.</li>
+</ul>
+</article>
+<article class="job">
+<h3>Trainee, Production Control and Logistics</h3>
+<p class="meta">Delphi-TVS Technologies Ltd., Oragadam · May 2019 – Apr 2020</p>
+<ul class="pts">
+<li>Tracked stock levels and dispatch schedules for domestic and export customers to support on-time delivery.</li>
+<li>Managed inventory with FIFO and Kanban, and handled invoicing, dispatch and material movement.</li>
+<li>Recorded logistics activity in SAP SD and SAP WM.</li>
+<li>Handled reverse logistics and defective-parts claims, and supported corrective and preventive action planning.</li>
+</ul>
+</article>
+</div>
+</section>
+
+<section id="projects">
+<h2>Projects</h2>
+<div class="projects">
+<article class="proj">
+<h3>PhonePe Pulse: Data Visualization and Exploration</h3>
+<ul class="chips"><li>Python</li><li>Pandas</li><li>SQL</li><li>PostgreSQL</li><li>Streamlit</li><li>Plotly</li></ul>
+<ul class="pts">
+<li>Built an interactive Streamlit dashboard to explore PhonePe transaction, insurance and user data by year, quarter, state and district.</li>
+<li>Created comparative Plotly charts for state-wise and district-wise transaction patterns.</li>
+<li>Cleaned the source data with Pandas and loaded it into PostgreSQL for SQL analysis.</li>
+</ul>
+</article>
+<article class="proj">
+<h3>YouTube Data Harvesting and Warehousing</h3>
+<ul class="chips"><li>Python</li><li>YouTube Data API</li><li>MongoDB</li><li>PostgreSQL</li><li>SQL</li><li>Streamlit</li><li>Plotly</li></ul>
+<ul class="pts">
+<li>Collected channel, playlist, video and comment data through the YouTube Data API.</li>
+<li>Stored raw data in MongoDB and migrated it to PostgreSQL for warehousing.</li>
+<li>Wrote SQL queries on channels, videos and engagement, and presented results in a Streamlit app with Plotly charts.</li>
+</ul>
+</article>
+<article class="proj">
+<h3>Industrial Copper Modeling</h3>
+<ul class="chips"><li>Python</li><li>Pandas</li><li>NumPy</li><li>Scikit-learn</li><li>Streamlit</li></ul>
+<ul class="pts">
+<li>Cleaned and prepared industrial sales data for predictive modeling.</li>
+<li>Built a classification model to predict Won/Lost deals and a regression model to estimate selling prices.</li>
+<li>Deployed both models in a Streamlit app that gives instant predictions from user inputs.</li>
+</ul>
+</article>
+</div>
+</section>
+
+<section id="education">
+<h2>Education and certificates</h2>
+<div class="two">
+<div>
+<h3>B.E. Mechanical Engineering</h3>
+<p>SKP Engineering College, Tiruvannamalai · 2015 – 2019</p>
+</div>
+<div>
+<h3>Master Data Science Program</h3>
+<p>GUVI Geek Network (GUVI / HCL) · Oct 2023 – Apr 2024</p>
+<h3>Microsoft Power BI</h3>
+<p>GUVI Geek Networks (GUVI / HCL) · Nov 2026</p>
+</div>
+</div>
+</section>
+
+<section id="contact" class="contact">
+<h2>Contact</h2>
+<p>Open to data analyst roles. Email is the quickest way to reach me.</p>
+<div class="cta">
+<a class="btn" href="mailto:dsvenkat1998@gmail.com">dsvenkat1998@gmail.com</a>
+<a class="btn alt" href="tel:+918667878214">+91 86678 78214</a>
+</div>
+<p>Based in Tiruvannamalai, Tamil Nadu.</p>
+</section>
+</div>
+<footer><div class="wrap">© 2026 M Venkatesan</div></footer>
+<script>
+(function(){
+var b=document.getElementById('theme'),r=document.documentElement;
+b.addEventListener('click',function(){
+var dark=r.getAttribute('data-theme')?r.getAttribute('data-theme')==='dark':window.matchMedia('(prefers-color-scheme: dark)').matches;
+r.setAttribute('data-theme',dark?'light':'dark');
+});
+})();
+</script>
+</body>
+</html>
